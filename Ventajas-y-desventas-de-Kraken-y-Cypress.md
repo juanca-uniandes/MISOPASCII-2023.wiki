@@ -1,5 +1,3 @@
-## Comparación entre Kraken y Cypress
-
 | Descripción | Kraken | Cypress |
 |----------|--------|---------|
 | Sintaxis Legible | Sí | Sí |
