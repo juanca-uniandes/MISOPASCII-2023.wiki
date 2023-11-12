@@ -13,7 +13,4 @@ Aquí encontrarás información detallada sobre las funcionalidades seleccionada
 ### [Ventajas y Desventajas de Kraken y Cypress](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Ventajas-y-desventas-de-Kraken-y-Cypress)
 Descubre las ventajas y desventajas de Kraken y Cypress, dos herramientas esenciales en el desarrollo de software.
 
-## Acerca de Mí
-Soy estudiante en la Universidad de los Andes y estoy emocionado de compartir conocimientos y experiencias en esta Wiki. ¡Explora y aprende!
-
 ¡Gracias por visitar la Wiki de MISOPASCII-2023!
