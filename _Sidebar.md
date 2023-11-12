@@ -1,16 +1,5 @@
 # Entrega Semana 5
 
-## Funcionalidades y Escenarios de Prueba Seleccionados
-- [Crear Página Exitosamente](#crear-página-exitosamente)
-- [Crear Etiqueta Exitosamente](#crear-etiqueta-exitosamente)
-- [Crear Post Exitosamente](#crear-post-exitosamente)
-- [Cerrar Sesión Exitosamente](#cerrar-sesión-exitosamente)
-- [Iniciar Sesión Exitosamente](#iniciar-sesión-exitosamente)
+## [Funcionalidades y Escenarios de Prueba Seleccionados](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Funcionalidades-y-escenarios-de-prueba-seleccionados)
 
-## Ventajas y Desventajas de Kraken y Cypress
-- [Kraken](#ventajas-y-desventajas-de-kraken)
-  - [Ventajas](#ventajas-de-kraken)
-  - [Desventajas](#desventajas-de-kraken)
-- [Cypress](#ventajas-y-desventajas-de-cypress)
-  - [Ventajas](#ventajas-de-cypress)
-  - [Desventajas](#desventajas-de-cypress)
+## [Ventajas y Desventajas de Kraken y Cypress](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Ventajas-y-desventas-de-Kraken-y-Cypress)
