@@ -1,6 +1,5 @@
-|                     | Kraken                                | Cypress                                |
+|      **Pros**                | Kraken                                | Cypress                                |
 |---------------------|-----------------------------------------|----------------------------------------|
-| **Pros**            |                                         |                                        |
 | Soporte para BDD    | Sí                                      | No                                     |
 | Sintaxis Legible     | Sí                                      | Sí                                     |
 | Soporte para Varios Idiomas | Sí                               | No                                     |
