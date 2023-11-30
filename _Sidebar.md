@@ -5,3 +5,6 @@
 #### [Ventajas y Desventajas de Kraken y Cypress](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Ventajas-y-desventas-de-Kraken-y-Cypress)
 
 ## Entrega Semana VIII
+#### [Estrategia de pruebas](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Estrategia-de-pruebas-SEMANA-VIII)
+
+
