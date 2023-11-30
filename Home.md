@@ -5,12 +5,3 @@
 ## Contacto
 - **Nombre:** Juan Camilo Vallejos Guerrero
 - **Correo Electrónico:** j.vallejos@uniandes.edu.co
-
-## Contenido Destacado
-### [Funcionalidades y Escenarios de Prueba Seleccionados](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Funcionalidades-y-escenarios-de-prueba-seleccionados)
-Aquí encontrarás información detallada sobre las funcionalidades seleccionadas y los escenarios de prueba.
-
-### [Ventajas y Desventajas de Kraken y Cypress](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Ventajas-y-desventas-de-Kraken-y-Cypress)
-Descubre las ventajas y desventajas de Kraken y Cypress, dos herramientas esenciales en el desarrollo de software.
-
-¡Gracias por visitar la Wiki de MISOPASCII-2023!
