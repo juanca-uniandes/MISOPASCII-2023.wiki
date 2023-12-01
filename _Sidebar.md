@@ -6,7 +6,7 @@
 
 ## Entrega Semana VIII
 #### [Estrategia de pruebas](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Estrategia-de-pruebas-SEMANA-VIII)
-#### [Funcionalidades y Escenarios de Prueba Seleccionados]
+#### [Funcionalidades y Escenarios de Prueba Seleccionados]()
 #### [Presupuesto](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Presupuesto-semana-VIII)
 #### [Inventario de pruebas Manuales](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Inventario-pruebas-manuales-semana-VIII)
 #### [Pros y contras de cypress](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Pros-y-contras-de-cypress)
