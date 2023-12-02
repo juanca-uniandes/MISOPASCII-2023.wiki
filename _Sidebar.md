@@ -10,6 +10,7 @@
 #### [Funcionalidades y Escenarios de Prueba Seleccionados](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Funcionalidad-y-escenarios-de-pruebas-semana-VIII)
 #### [Inventario de pruebas Manuales](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Inventario-pruebas-manuales-semana-VIII)
 #### [Pros y contras herramientas usadas para las pruebas](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Pros-y-contras-de-las-herramientas-usadas-para-las-pruebas)
+#### [Retrospectiva DAKI](https://github.com/juanca-uniandes/MISOPASCII-2023/wiki/Retrospectiva)
 
 
 
